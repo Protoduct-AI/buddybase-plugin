@@ -1,0 +1,24 @@
+{
+  "name": "buddybase",
+  "displayName": "buddybase",
+  "version": "1.0.0",
+  "description": "Keep personal records like expenses, vocabulary and health logs in your own buddybase through its hosted MCP server.",
+  "author": {
+    "name": "ProtoductAI Inc.",
+    "email": "support@protoductai.com"
+  },
+  "homepage": "https://mcp.buddybase.protoductai.com/docs",
+  "repository": "https://github.com/Protoduct-AI/buddybase-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "records",
+    "tracker",
+    "expenses",
+    "vocabulary",
+    "health-log",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
