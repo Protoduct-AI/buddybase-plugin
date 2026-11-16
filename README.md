@@ -2,7 +2,7 @@
 
 Connects your agent to [buddybase](https://mcp.buddybase.protoductai.com/docs), a small personal database you fill from chat, through buddybase's hosted MCP server at `https://mcp.buddybase.protoductai.com/mcp`.
 
-This plugin works in Cursor and Grok Bot. It contains one MCP server and one skill (`get-started`). It has no commands, hooks or local code.
+This plugin works in Cursor and Grok Bot. It contains one MCP server and two skills (`get-started`, and `copy-from-apps` for bringing records from Hachimo, Ledgie, Hearth, Fracta or Lore into buddybase when you ask). It has no commands, hooks or local code.
 
 ## Requirements
 
@@ -26,10 +26,10 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 | Tool | What it does | Changes data |
 |---|---|---|
 | `list_collections` | List your collections with record counts | No |
-| `apply_template` | Set up a collection from a template (expenses, vocabulary, health log) | Yes |
+| `apply_template` | Set up a collection from a template (expenses, vocabulary, health log, or a copy of another ProtoductAI app's records) | Yes |
 | `create_collection` | Create a collection with your own fields | Yes |
 | `update_collection` | Rename a collection or add and change its fields | Yes |
-| `save_record` | Save one record | Yes |
+| `save_record` | Save one record (a copy from another app is updated in place, not duplicated) | Yes |
 | `update_record` | Change values of one record | Yes |
 | `delete_record` | Delete one record (kept in the history and can be restored) | Yes |
 | `query_records` | Filter, sort and total records | No |
