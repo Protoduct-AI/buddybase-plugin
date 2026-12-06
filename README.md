@@ -26,7 +26,8 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 | Tool | What it does | Changes data |
 |---|---|---|
 | `list_collections` | List your collections with record counts | No |
-| `apply_template` | Set up a collection from a template (expenses, vocabulary, health log) | Yes |
+| `browse_templates` | Search the template catalog (60+ uses: money, health, mood, study, work, home, family, hobbies, travel) | No |
+| `apply_template` | Add a collection from a template (expenses, sleep, reading, pets, and more); ready to record right away | Yes |
 | `create_collection` | Create a collection with your own fields | Yes |
 | `update_collection` | Rename a collection or add and change its fields | Yes |
 | `save_record` | Save one record | Yes |
